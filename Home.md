@@ -31,7 +31,7 @@ An simple general purpose UI library to create custom user defied menu in modern
 ##How to integrate
 1. Using gradle library dependency:
 
-  ````compile 'com.hlab.fabrevealmenu:fab-reveal-menu:1.0.0'````
+  ````compile 'com.hlab.fabrevealmenu:fab-reveal-menu:1.0.1'````
 
   **OR**
 
