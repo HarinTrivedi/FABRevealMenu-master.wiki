@@ -1,10 +1,10 @@
 Welcome to the FABRevealMenu-master wiki!
 
-#FABRevealMenu
+# FABRevealMenu
 ***
 An simple general purpose UI library to create custom user defied menu in modern way with your favourite Floating action button. It incorporates lollipop circular reveal view with cool animations somewhat inspired from google material design guideline <https://material.google.com/components/buttons-floating-action-button.html#buttons-floating-action-button-transitions>
 ***
-##Features
+## Features
  * Easy integration
  * Easy customisation
  * Simply binds menu resources
@@ -13,7 +13,7 @@ An simple general purpose UI library to create custom user defied menu in modern
 
 ***
 
-##Demo
+## Demo
 * Horizontal Menu
 
 ![demo_horizontal](http://i.imgur.com/5bvlWoM.gif)
@@ -28,7 +28,7 @@ An simple general purpose UI library to create custom user defied menu in modern
 
 
 ***
-##How to integrate
+## How to integrate
 1. Using gradle library dependency:
 
   ````compile 'com.hlab.fabrevealmenu:fab-reveal-menu:1.0.1'````
@@ -40,7 +40,7 @@ An simple general purpose UI library to create custom user defied menu in modern
   ````compile project(':fabrevealmenu')````
 
 ***
-##How to use
+## How to use
 * By xml
 
 Add namespace in layout like: 
@@ -97,3 +97,22 @@ You can inflate custom view by two ways
 2. CircularReveal <https://github.com/ozodrukh/CircularReveal>
 
 ## More is coming, Enjoy and post issues/suggestion if you love to use this 👍 
+
+***
+
+## LICENSE
+````
+Copyright 2016 Harry's Lab
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+````
