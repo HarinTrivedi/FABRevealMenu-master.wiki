@@ -5,6 +5,7 @@ Welcome to the FABRevealMenu-master wiki!
 An simple general purpose UI library to create custom user defied menu in modern way with your favourite Floating action button. It incorporates lollipop circular reveal view with cool animations somewhat inspired from google material design guideline <https://material.google.com/components/buttons-floating-action-button.html#buttons-floating-action-button-transitions>
 ***
 ## Features
+ * Supports api level 15(Ice-cream Sandwitch) and bove.
  * Easy integration
  * Easy customisation
  * Simply binds menu resources
