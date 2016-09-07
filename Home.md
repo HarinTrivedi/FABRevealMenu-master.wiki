@@ -40,6 +40,16 @@ An simple general purpose UI library to create custom user defied menu in modern
 
   ````compile project(':fabrevealmenu')````
 
+3. Using Maven:
+  ````
+  <dependency>
+    <groupId>com.hlab.fabrevealmenu</groupId>
+    <artifactId>fab-reveal-menu</artifactId>
+    <version>1.0.1</version>
+    <type>pom</type>
+  </dependency>
+  ````
+
 ***
 ## How to use
 * By xml
