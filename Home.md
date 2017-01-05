@@ -30,6 +30,20 @@ An simple general purpose UI library to create custom user defied menu in modern
 
 ***
 ## How to integrate
+
+First update your project (top level) gradle file and append this code (**important!**)
+
+````
+allprojects {
+    repositories {
+        maven {
+            url "https://jitpack.io"
+        }
+        jcenter()
+    }
+}
+````
+
 1. Using gradle library dependency:
 
   ````compile 'com.hlab.fabrevealmenu:fab-reveal-menu:1.0.1'````
@@ -39,16 +53,6 @@ An simple general purpose UI library to create custom user defied menu in modern
 2. Using gradle module dependency:
 
   ````compile project(':fabrevealmenu')````
-
-3. Using Maven:
-  ````
-  <dependency>
-    <groupId>com.hlab.fabrevealmenu</groupId>
-    <artifactId>fab-reveal-menu</artifactId>
-    <version>1.0.1</version>
-    <type>pom</type>
-  </dependency>
-  ````
 
 ***
 ## How to use
