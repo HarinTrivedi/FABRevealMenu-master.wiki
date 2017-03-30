@@ -46,7 +46,7 @@ allprojects {
 
 1. Using gradle library dependency:
 
-  ````compile 'com.hlab.fabrevealmenu:fab-reveal-menu:1.0.1'````
+  ````compile 'com.hlab.fabrevealmenu:fab-reveal-menu:1.0.2'````
 
   **OR**
 
