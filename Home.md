@@ -17,15 +17,15 @@ An simple general purpose UI library to create custom user defied menu in modern
 ## Demo
 * Horizontal Menu
 
-![demo_horizontal](http://i.imgur.com/5bvlWoM.gif)
+![demo_horizontal](https://i.imgur.com/sS7SKp3.gif)
 
 * Vertical Menu
 
-![demo_horizontal](http://i.imgur.com/ZNl4FB2.gif)
+![demo_horizontal](https://i.imgur.com/OPO0sCn.gif)
 
 * Custom view in Menu
 
-![demo_horizontal](http://i.imgur.com/IJIPWCJ.gif)
+![demo_horizontal](https://i.imgur.com/FMrFoHs.gif)
 
 
 ***
