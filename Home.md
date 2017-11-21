@@ -46,7 +46,7 @@ allprojects {
 
 1. Using gradle library dependency:
 
-  ````compile 'com.hlab.fabrevealmenu:fab-reveal-menu:1.0.2'````
+  ````compile 'com.hlab.fabrevealmenu:fab-reveal-menu:1.0.3'````
 
   **OR**
 
@@ -76,7 +76,10 @@ Use FABRevealMenu in xml layout like:
         app:menuTitleTextColor="@colorRes"
         app:showOverlay="true/false"
         app:showTitle="true/false"
-        app:overlayBackground="@colorRes"/>
+        app:overlayBackground="@colorRes"
+        app:menuSize="normal/small"
+        app:menuTitleFontFamily="@font/quicksand"
+        app:menuTitleDisabledTextColor="@colorRes""/>
     
 
 
@@ -93,6 +96,11 @@ All attributes can also be set/altered by below methods:
     setTitleVisible(boolean) // set menu item title visibility
     setMenuTitleTextColor(@ColorRes) // change menu item text color
     setMenuDirection(Direction) // change menu direction when showed : place FAB on screen properly to change directions
+    enableItemAnimation(boolean) // enable animations
+    setSmallerMenu() // small size menu
+    setNormalMenu() // normal size menu
+    setMenuTitleDisabledTextColor(@ColorRes) // set disable text color
+    setMenuTitleTypeface(@FontRes) // set custom font typeface
 
 ````
 
@@ -117,7 +125,7 @@ You can inflate custom view by two ways
 
 ## LICENSE
 ````
-Copyright 2016 Harry's Lab
+Copyright 2017 Harry's Lab
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
