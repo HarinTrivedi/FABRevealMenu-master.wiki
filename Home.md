@@ -15,6 +15,9 @@ An simple general purpose UI library to create custom user defied menu in modern
 ***
 
 ## Demo
+![demo_1](https://i.imgur.com/oICjVmZ.png)
+![demo_2](https://i.imgur.com/7Hix9If.png)
+
 * Horizontal Menu
 
 ![demo_horizontal](https://i.imgur.com/sS7SKp3.gif)
