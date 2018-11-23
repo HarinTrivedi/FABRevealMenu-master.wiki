@@ -5,7 +5,7 @@ Welcome to the FABRevealMenu-master wiki!
 An simple general purpose UI library to create custom user defied menu in modern way with your favourite Floating action button. It incorporates lollipop circular reveal view with cool animations somewhat inspired from google material design guideline <https://material.google.com/components/buttons-floating-action-button.html#buttons-floating-action-button-transitions>
 ***
 ## Features
- * Supports api level 15(Ice-cream Sandwich) and above.
+ * Supports api level 21(lollipop) and above.
  * Easy integration
  * Easy customisation
  * Simply binds menu resources
@@ -49,7 +49,7 @@ allprojects {
 
 1. Using gradle library dependency:
 
-  ````compile 'com.hlab.fabrevealmenu:fab-reveal-menu:1.0.3'````
+  ````compile 'com.hlab.fabrevealmenu:fab-reveal-menu:1.0.4'````
 
   **OR**
 
@@ -128,7 +128,7 @@ You can inflate custom view by two ways
 
 ## LICENSE
 ````
-Copyright 2017 Harry's Lab
+Copyright 2018 Harry's Lab
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
