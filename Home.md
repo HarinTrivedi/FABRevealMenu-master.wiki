@@ -119,8 +119,7 @@ You can inflate custom view by two ways
 
 ## Thanks to
 
-1. ArcAnimator <https://github.com/asyl/ArcAnimator>
-2. CircularReveal <https://github.com/ozodrukh/CircularReveal>
+ArcAnimator <https://github.com/asyl/ArcAnimator>
 
 ## More is coming, Enjoy and post issues/suggestion if you love to use this 👍 
 
